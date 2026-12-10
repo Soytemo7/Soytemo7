@@ -1,29 +1,34 @@
+
 # Manuel Cuauhtémoc Parra Flores
 
-## Ingeniero en Computación | Desarrollador de Software | Contador Público | Abogado Fiscalista
+## Desarrollador de Software | Ingeniero en Computación | Doctor en Derecho Fiscal | Contador Público
 
-Bienvenido a mi perfil de GitHub. Soy un profesional multidisciplinario con experiencia en **tecnología, desarrollo de software, sistemas computacionales, contabilidad, derecho fiscal y docencia universitaria**.
+Bienvenido a mi perfil de GitHub.
 
-Mi trayectoria integra el análisis tecnológico con la visión administrativa y jurídica, enfocándome en el desarrollo de soluciones digitales, automatización de procesos y transformación tecnológica.
+Soy un profesional multidisciplinario cuya trayectoria integra **desarrollo de software, ingeniería en computación, inteligencia artificial, contabilidad, finanzas y derecho fiscal**.
+
+Mi enfoque está orientado al diseño y desarrollo de soluciones tecnológicas, arquitectura de sistemas, automatización de procesos e integración de tecnologías emergentes para resolver necesidades del ámbito profesional y empresarial.
 
 ---
 
 ## 🚀 Perfil profesional
 
-- 💻 Desarrollo de software y sistemas computacionales.
-- 🤖 Inteligencia artificial, modelos de lenguaje (LLM) y tecnologías emergentes.
-- ⚙️ Automatización de procesos administrativos y financieros.
-- 📊 Contabilidad, finanzas y transformación digital.
-- ⚖️ Derecho fiscal y análisis jurídico aplicado a la tecnología.
-- 🎓 Docencia universitaria en áreas de tecnología, administración, contabilidad y derecho.
+- 💻 Desarrollo de software, aplicaciones web y sistemas computacionales.
+- 🤖 Inteligencia artificial, modelos de lenguaje (LLM) e IA generativa.
+- ⚙️ Automatización de procesos y desarrollo de soluciones digitales.
+- 🗄️ Diseño, integración y administración de bases de datos.
+- ☁️ Tecnologías en la nube, despliegue y administración de aplicaciones.
+- 📊 Contabilidad, administración financiera y análisis de información.
+- ⚖️ Derecho fiscal y análisis jurídico.
+- 🎓 Docencia universitaria y formación profesional.
 
 ---
 
-## 🌐 Mi CV Profesional
+## 🌐 Sitio profesional
 
-Consulta mi trayectoria completa:
+Conoce mi trayectoria académica, experiencia profesional, habilidades y proyectos:
 
-🔗 [Ver CV Profesional](https://soytemo7.github.io/CV/)
+🔗 **[manuelparraflores.com](https://manuelparraflores.com/)**
 
 ---
 
@@ -35,28 +40,39 @@ Consulta mi trayectoria completa:
 - CSS3
 - JavaScript
 - React
+- Vite
 - Node.js
 - Express
 - Python
-- Git
-- GitHub
+- Git y GitHub
 
 ### Bases de datos
 
-- SQL
+- PostgreSQL
 - MongoDB
+- SQL
+- Prisma ORM
 - Diseño y administración de bases de datos
 
-### Inteligencia Artificial
+### Inteligencia artificial
 
 - Modelos de lenguaje (LLM)
 - IA generativa
-- Automatización con inteligencia artificial
 - Ejecución local de modelos de IA
+- Integración de inteligencia artificial en aplicaciones
+- Automatización mediante IA
 
-### Datos y herramientas profesionales
+### Infraestructura y desarrollo
 
-- Excel avanzado
+- GitHub Actions
+- Docker
+- Despliegue de aplicaciones
+- Servicios en la nube
+- APIs REST
+
+### Herramientas profesionales
+
+- Microsoft Excel avanzado
 - Análisis de información
 - Sistemas administrativos y contables
 
@@ -64,15 +80,17 @@ Consulta mi trayectoria completa:
 
 ## 📚 Áreas de interés
 
-- Ingeniería de software
-- Arquitectura de sistemas
-- Desarrollo web
-- Inteligencia artificial aplicada
-- Ciencia de datos
-- Transformación digital
-- Derecho tecnológico
-- Finanzas y tecnología (FinTech)
-- Automatización empresarial
+- Ingeniería de software.
+- Arquitectura de sistemas.
+- Desarrollo web y aplicaciones modernas.
+- Inteligencia artificial aplicada.
+- Ciencia de datos.
+- Computación en la nube.
+- Ciberseguridad.
+- Transformación digital.
+- FinTech.
+- Derecho tecnológico.
+- Automatización empresarial.
 
 ---
 
@@ -80,30 +98,34 @@ Consulta mi trayectoria completa:
 
 En este perfil encontrarás proyectos relacionados con:
 
-- Desarrollo de aplicaciones web.
-- Sistemas administrativos.
+- Desarrollo de aplicaciones web con React y Node.js.
+- Sistemas con autenticación y administración de usuarios.
+- APIs y servicios backend.
+- Integración de bases de datos SQL y NoSQL.
+- Aplicaciones con inteligencia artificial.
 - Automatización de procesos.
-- Integración de inteligencia artificial.
 - Soluciones tecnológicas orientadas al ámbito profesional.
 
 ---
 
 ## 🎓 Formación multidisciplinaria
 
-Mi formación combina diferentes áreas del conocimiento:
+Mi preparación académica integra distintas áreas del conocimiento:
 
 - Ingeniería en Computación.
+- Desarrollo de Software.
+- Administración de las Finanzas.
 - Contaduría Pública.
 - Derecho.
-- Administración y Finanzas.
-- Investigación y docencia universitaria.
+- Posgrado y especialización en Derecho Fiscal.
+- Dirección e Ingeniería de Software.
 
 ---
 
 ## 📫 Contacto
 
 🌐 **Sitio profesional:**  
-https://soytemo7.github.io/CV/
+https://manuelparraflores.com/
 
 💻 **GitHub:**  
 https://github.com/Soytemo7
@@ -111,3 +133,4 @@ https://github.com/Soytemo7
 ---
 
 ⭐ Gracias por visitar mi perfil.
+
